@@ -12,15 +12,12 @@ Say "save" to any AI agent and it writes one numbered Markdown record with the f
 
 ## Install
 
-1.Just paste this link to your agent and ask it to install the skill. Your agent can do the rest:
-https://github.com/matica0902/Agent-Record-Rules-Claude
-
-2.Or
+1. Run:
 ```
 npx skills add matica0902/Agent-Record-Rules-Claude
 ```
 
-3. Or copy `skills/agent-record-rules-public/SKILL.md` into your agent's skills folder (for Claude Code: `~/.claude/skills/agent-record-rules-public/SKILL.md`).
+2. Or copy the skill file into your agent's skills folder.
 
  
 
@@ -28,7 +25,7 @@ npx skills add matica0902/Agent-Record-Rules-Claude
 
 Chat as usual. When you're done, just say "save".
 
-<img width="1520" height="978" alt="example" src="https://github.com/user-attachments/assets/4110e39e-dbd0-4ef1-b308-4a37869740ad" />
+![example](https://github.com/user-attachments/assets/4110e39e-dbd0-4ef1-b308-4a37869740ad)
 
 The file it writes:
 
@@ -50,7 +47,7 @@ Keywords: [Sarah, logo design, coffee, expense]
 - Met Sarah about the logo design; spent 15 dollars; done.
 
 ## Original conversation
-**User:** Had coffee with Sarah today about the logo design. Spent $15.
+**User:** Had coffee with Sarah today about the logo design. Spent 15 dollars.
 **Agent:** Sounds productive. Did you settle on the design?
 **User:** Yes, it's done.
 **User:** save
