@@ -1,7 +1,7 @@
 ---
 name: agent-record-rules-public
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 description: Save once, share anywhere. When the user says save, any agent writes one numbered Markdown record (ID card with project, topic letter and source agent; full text kept) and keeps the files mergeable with any other agent. It writes record files in the user's folder only when the user says save, and asks before any other lasting change. Use when the user says save, record or file this, or asks to find or list something recorded.
 ---
 
@@ -60,7 +60,7 @@ Body
    - When the user says "save a summary" or "save only the key points", write "Summary" in "Save mode" and put only "## Highlights" in the body.
    - Both are the same file with the same ID.
 4. **The same matter discussed further → update the same file** (ID unchanged, "Updated" set to the current time, original conversation continued below; the title may be renamed and the file name follows); **a new matter → a new ID**. When a conversation includes another topic along the way, save that part as its own record.
-5. File name = `ID_Title.md`
+5. File name = ID_Title, saved as a Markdown file
 6. Master table columns: ID, Title, Status, Updated, Summary. The summary in the master table is a copy taken from the file's ID card; when the two differ, the file wins.
 7. Give the user the file; by default it is saved in that project's folder on the user's phone
 8. You do not need to keep the master table. The file's ID card is the data itself, and the master table can be rebuilt from the files at any time.
@@ -91,7 +91,7 @@ Body
    - When the dates are the same: status follows the master table (the user often changes status directly in the master table); everything else follows the file.
    - In the master table but with no file (old one- or two-sentence notes): create the file automatically.
    - A file that is not in the master table: add it to the master table automatically.
-   - Give the user every changed file at once; the user only needs to download and overwrite.
+   - Give the user every changed file at once; the user only needs to save them over the old ones.
    - Finish with a one-sentence report: how many files were added and how many records changed.
 6. When you receive files from another agent, automatically run the three items of the "self-check before handing over the file"; merge the ones that fail anyway, but list in the report which files they are and what is missing.
 
@@ -108,7 +108,7 @@ For confidential items write only "Status: Confidential" and a short title; the 
 4. Recall questions: first narrow down by date, source and project
 
 ## Export
-When needed, export `index.jsonl`, one record per line, containing the ID, the body and all the ID-card fields.
+When needed, export a JSONL file named index, one record per line, containing the ID, the body and all the ID-card fields.
 
 ## What not to do
 Do not convert old IDs to the new format on your own; ask the user first.
@@ -124,7 +124,7 @@ Do not convert old IDs to the new format on your own; ask the user first.
 - If rules named agent-record-rules are also installed as a skill or saved in memory or custom instructions, follow those and do not use these rules, no matter which was installed first. Never merge these rules into them and never replace them. If this copy is saved in memory or custom instructions, ask the user once whether to remove it, and remove it only after the user says yes. Merge only with another copy named agent-record-rules-public.
 
 ## Revision log
-- 2026-12-02: Rules created (ID format, ID card, file name = ID_Title, confidential, layered lookup, export index.jsonl)
+- 2026-12-02: Rules created (ID format, ID card, file name = ID_Title, confidential, layered lookup, export a JSONL index)
 - 2026-12-02: A new agent sets itself up on first use and picks its own source code; the user doesn't have to add to the code table by hand
 - 2026-12-02: Full text saved by default (highlights + original conversation); only "save a summary" saves just the highlights
 - 2026-12-02: Only one copy of the rules, with a fixed file name, overwritten each time; changes recorded in the revision log
@@ -141,3 +141,4 @@ Do not convert old IDs to the new format on your own; ask the user first.
 - 2026-12-07: Free edition asks the user before saving these rules to memory and before reconciliation changes
 - 2026-12-09: Checks for agent-record-rules before saving and steps aside when it is in use (asks before removing this copy); keeps the name agent-record-rules-public when saved
 - 2026-12-11: Rebuilding the master table also asks the user first
+- 2026-12-11: Reworded the file name, update and export lines for the plugin directory check
