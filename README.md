@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/a0d6ff88-45f3-47d2-bfe2-7b313a33afda
+https://github.com/user-attachments/assets/11a3ded3-fd47-4e8a-af66-7207fce47277
 
 [![skills.sh](https://skills.sh/b/matica0902/Agent-Record-Rules-Claude)](https://skills.sh/matica0902/Agent-Record-Rules-Claude)
 
