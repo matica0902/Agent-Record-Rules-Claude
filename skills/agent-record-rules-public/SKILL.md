@@ -85,7 +85,7 @@ Body
 1. Rule files: the clauses follow whichever copy has the newer revision log; the revision logs, codes in use and official fields are the union of both.
 2. Fields: match by name, not by position; keep every field from both sides, leaving blanks where there is no value. When an old file's keywords have no square brackets, split them at the commas into a list automatically.
 3. Data: match by ID; keep everything whose IDs differ; for the same ID, keep the one with the newer "Updated" date.
-4. When the master table doesn't match or is missing, rebuild it from the ID cards of all the files.
+4. When the master table doesn't match or is missing, list what would change first; rebuild it from the ID cards of all the files only after the user agrees.
 5. Reconciliation (when moving, merging or tidying: list the changes first, then go ahead after the user agrees):
    - When the master table and a file differ, the newer "Updated" date wins.
    - When the dates are the same: status follows the master table (the user often changes status directly in the master table); everything else follows the file.
@@ -140,3 +140,4 @@ Do not convert old IDs to the new format on your own; ask the user first.
 - 2026-12-06: Free edition (agent-record-rules-public): saving, merging and lookup only
 - 2026-12-07: Free edition asks the user before saving these rules to memory and before reconciliation changes
 - 2026-12-09: Checks for agent-record-rules before saving and steps aside when it is in use (asks before removing this copy); keeps the name agent-record-rules-public when saved
+- 2026-12-11: Rebuilding the master table also asks the user first
